@@ -1,0 +1,83 @@
+* {
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+body {
+  background-color: hsl(194.7, 53.3%, 79%);
+  text-align: center;
+}
+
+/* TODO: consider changing the colors */
+@keyframes party-font {
+  0% {
+    text-shadow:
+      4px 4px 0 hsl(48.2, 100%, 62%),
+      8px 8px 0 hsl(274.2, 100%, 74.5%),
+      12px 12px 0 hsl(215.4, 100%, 65.1%);
+  }
+  100% {
+    text-shadow:
+      4px 4px 0 hsl(215.4, 100%, 65.1%),
+      8px 8px 0 hsl(48.2, 100%, 62%),
+      12px 12px 0 hsl(274.2, 100%, 74.5%);
+  }
+}
+
+h1 {
+  font-size: 9rem;
+  color: hsl(0, 100%, 71%);
+  animation: steps(2) 1.5s infinite party-font;
+  transform: rotate(-2deg);
+}
+
+p {
+  margin-top: 5rem;
+  font-size: 1.8rem;
+  color: hsl(267, 72%, 60%);
+  font-weight: bold;
+}
+
+img {
+  position: absolute;
+}
+
+@keyframes bug1-moves {
+  100% {
+    transform: scaleX(-3);
+  }
+}
+
+#bug1 {
+  left: 0;
+  bottom: 0;
+  width: 25%;
+  height: auto;
+  animation: steps(2) 3s infinite bug1-moves;
+}
+
+@keyframes bugface-moves {
+  0% {
+    transform: rotate(5deg);
+  }
+  100% {
+    transform: rotate(-15deg);
+  }
+}
+
+#bugface {
+  left: 0;
+  right: 0;
+  margin-inline: auto;
+  width: 20%;
+  height: auto;
+  bottom: 0;
+  animation: steps(2) 1.5s infinite bugface-moves;
+}
+
+#dancing-bug {
+  right: 0;
+  bottom: 0;
+  width: 15%;
+  height: auto;
+  margin: 0 2rem 2rem 0;
+}
