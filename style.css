@@ -5,6 +5,7 @@
 body {
   background-color: hsl(194.7, 53.3%, 79%);
   text-align: center;
+  overflow: hidden;
 }
 
 /* TODO: consider changing the colors */
